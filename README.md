@@ -1,6 +1,6 @@
 # Olivine-Orthopyroxene-Spinel geothermo-oxybarometer V15
 
-Welcome! This project uses calculates the equilibrium temperature between olivine and orthopyroxene and uses olivine-orthopyroxene-spinel geo-oxybarometer (Sack and Ghiorso, 1991a,b; Wood, 1990) to calculate oxygen fugacity in absolute log units, as well in reference to the Quartz-Fayalite-Magnetite, Iron-Wustite, and Nickle-Nickle-Oxide buffers. To use these calculators simply copy your data to the 'oos-input' excel file in the repository and upload it to the Jupyter notebook, and input the pressure in bars at which your sample is thought to have formed. The calculators in the Jupyter notebook are built upon the ThermoEngine package from the ENKI project.
+Welcome! This project uses the olivine-spinel geothermometer (Jianping et al., 1995) and olivine-orthopyroxene-spinel geo-oxybarometer (Sack and Ghiorso, 1991a,b; Wood, 1990). The calculators in the Jupyter notebook are built upon the ThermoEngine package from the ENKI project.
 
 
 To use the geothermo-barometer app, click the 'launch binder' tab near the top of the page, which will take you to repository interface. If you use the results derived from this app in publications, please cite it using the DOI badge indicated.
@@ -37,23 +37,5 @@ T°K=((4250×Y_Cr^Spl )+1343)/((ln_Kd^0)+(1.825×Y_Cr^Spl)+0.571) (Eq. 10)
           Y_Fe3+^Spl = mole fraction of Fe3+ in spinel [Fe3+/Cr+Al+Fe3+]
     
     
-    
-Olivine-Orthopyroxene-Spinel oxybarometer (Wood, 1990)
-    
-log⁡(fO2)=[log⁡fO2 (QFM)_(P,T)+220/T+0.35-0.0369P/T] - [12(log⁡(X_Fe^Ol))-(2620/T)((X_Mg^Ol)^2)] + [3(log⁡(X_Fe^M1*X_Fe^M2 )^opx]+ [2(log(a_Fe3O4^spl))]
-
-  Where: 
-  
-    P = pressure in bars --> inputted by the user
-    
-    log⁡(fO2)= -2441.9/T°K+8.29
-    
-    [12(log⁡(X_Fe^Ol))-(2620/T)((X_Mg^Ol)^2)] --> X_Mg^Ol = mole fraction of forsterite, and  X_Fe^Ol = mole fraction of fayalite
-    
-    [3(log⁡(X_Fe^M1*X_Fe^M2 )^opx] 
-      where... after the code calculates the individual cation values, including Al(IV), Al(VI), Cr, and Ti are placed into the M1 position of the opx formula, while   Ca and Mn cations are placed in M2. After this, Fe and Mg cations are evenly distributed between the M1 and M2 postions, and thus X_Fe^M1 and X_Fe^M2 can be calculated, where they represent the atomic fractions of Fe in the M1 and M2 positions.
-    
-    [2(log(a_Fe3O4^spl))]
-      where... a_Fe3O4^spl represents the activity of magnetite in spinel, which is calculated using the quinary model for cubic oxides from Sack and Ghioso (1991a, b)
-    
+   
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gl/SophieBenaroya%2Folivine-opx-spinel-geothermo-oxybarometer/HEAD)
