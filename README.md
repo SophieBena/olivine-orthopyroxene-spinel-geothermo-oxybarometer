@@ -2,6 +2,8 @@
 
 Welcome! This project uses the olivine-spinel geothermometer (Jianping et al., 1995) and olivine-orthopyroxene-spinel geo-oxybarometer (Sack and Ghiorso, 1991a, b, 1994a, b, c). The calculators in the Jupyter notebook are built upon the ThermoEngine package from the ENKI project.
 
+https://zenodo.org/badge/DOI/10.5281/zenodo.7682607.svg
+
 Instructions for using the Jupyter notebook:
 1. Download the 'oos_input.xslx' file. In this file, you will add the chemical data and calculation conditions (i.e. pressure, and temperature if you previously calculated it). DO NOT RENAME THIS FILE!
 2. In 'oos_input.xslx', you will find four rows of example data from an olivine-gabbroic shergottite. You can label the rows (column B) however you wish. In columns C – L, add the oxide data for spinel (in weight %). In M - U, add data for orthopyroxene, and in V - AD, add data for olivine. All compositional cells (C - AD) require a value. If you do not have a value, for example, you did not measure P2O5 wt.% in olivine, put a 0 in that cell. 
