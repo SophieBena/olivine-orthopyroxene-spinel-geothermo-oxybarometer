@@ -27,14 +27,23 @@ If you use the results derived from this app in publications, please cite it usi
 References: 
 
 Frost BR (1991) Introduction to oxygen fugacity and its petrologic signifi cance. Rev Mineral Geochem 25:1-9
+
 Herd, C.D.K., 2008. Basalts as Probes of Planetary Interior Redox State. Reviews in Mineralogy and Geochemistry 68, 527–553. https://doi.org/10.2138/rmg.2008.68.19
+
 Huebner JS, Sato M (1970) Oxygen fugacity-temperature relationships of manganese oxide and nickel oxide buffers. Am Mineral 55:934-952
+
 Jianping, L., Kornprobst, J., Vielzeuf, D., Fabriès, J., 1995. An improved experimental calibration of the olivine-spinel geothermometer. Chin. J. of Geochem. 14, 68–77. https://doi.org/10.1007/BF02840385
+
 Myers, J., Eugster, H.P., 1983. The system Fe-Si-O: Oxygen buffer calibrations to 1,500K. Contr. Mineral. and Petrol. 82, 75–90. https://doi.org/10.1007/BF00371177
+
 Sack, R.O., Ghiorso, M.S., 1994a. Thermodynamics of multicomponent pyroxenes: I. Formulation of a general model. Contr. Mineral. and Petrol. 116, 277–286. https://doi.org/10.1007/BF00306497
+
 Sack, R.O., Ghiorso, M.S., 1994b. Thermodynamics of multicomponent pyroxenes: II. Phase relations in the quadrilateral. Contr. Mineral. and Petrol. 116, 287–300. https://doi.org/10.1007/BF00306498
+
 Sack, R.O., Ghiorso, M.S., 1994c. Thermodynamics of multicomponent pyroxenes: III. Calibration of Fe2+(Mg)-1, TiAl2(MgSi2)-1, TiFe23+(MgSi2)-1, AlFe3+(MgSi)-1, NaAl(CaMg)-1, Al2(MgSi)-1 and Ca(Mg)-1 exchange reactions between pyroxenes and silicate melts. Contr. Mineral. and Petrol. 118, 271–296. https://doi.org/10.1007/BF00306648
+
 Sack, R.O., Ghiorso, M.S., 1991a. Chromian spinels as petrogenetic indicators: Thermodynamics and petrological applications. American Mineralogist 76, 827–847.
+
 Sack, R.O., Ghiorso, M.S., 1991b. An internally consistent model for the thermodynamic properties of Fe−Mg-titanomagnetite-aluminate spinels. Contr. Mineral. and Petrol. 106, 474–505. https://doi.org/10.1007/BF00321989
 
 
