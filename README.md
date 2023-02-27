@@ -2,7 +2,7 @@
 
 Welcome! This project uses the olivine-spinel geothermometer (Jianping et al., 1995) and olivine-orthopyroxene-spinel geo-oxybarometer (Sack and Ghiorso, 1991a, b, 1994a, b, c). The calculators in the Jupyter notebook are built upon the ThermoEngine package from the ENKI project.
 
-https://zenodo.org/badge/DOI/10.5281/zenodo.7682607.svg
+(https://zenodo.org/badge/DOI/10.5281/zenodo.7682607.svg)
 
 Instructions for using the Jupyter notebook:
 1. Download the 'oos_input.xslx' file. In this file, you will add the chemical data and calculation conditions (i.e. pressure, and temperature if you previously calculated it). DO NOT RENAME THIS FILE!
