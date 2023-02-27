@@ -1,9 +1,6 @@
 #pull thermoengine pkg from docker container
 FROM registry.gitlab.com/enki-portal/thermoengine:master
 
-#Copy local app to container
-COPY . ${HOME}/app
-
 #reset permissions to allow thermoengine to run
 USER root
 RUN chown -R ${NB_UID} ${HOME}
