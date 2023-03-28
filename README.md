@@ -16,7 +16,8 @@ Instructions for using the Jupyter notebook:
 8. Return to the notebook tab – it’s time to run it! Don't worry about all the lines of code you see; you will not have to interact with them. To run the code, hit the play button in the tab at the top (it looks like an arrowhead). If you hover over the symbol, it will say, 'Run the selected cells and advance.’
 9. Scroll to the bottom, and hit the 'Upload' button. Navigate to your oos_input.xslx file and select it. Hit continue.
 10. The calculators are now running! A file called 'oos_output.xslx' will begin to generate. At the bottom of the screen, you will see a pane with information about your session. This includes the kernel used and the amount of memory used to run the calculations. If next to the 'Python3 (ipykernel)' it says 'Busy', then the calculations are running. Wait until it says 'Idle' before downloading the output file to ensure you will have all the results.
-11. The output file will contain all the initial data you used and the results for each row in columns AE - AI. In column AE you will find the temperature (in Celsius) calculated by the olivine-spinel geothermometer. If you input your own temperature, the output will simply be the temperature in Celsius you listed. In columns AF – AI, you will find the oxybarometer results. These include the absolute log fO2 (in column AF), the fO2 relative to the Quartz-Fayalite-Magnetite buffer as defined by Frost (1991), listed as 'd QFM' (in column AG), the fO2 relative to the Iron-Wustite buffer as defined by Euster and Wones (1982), listed as 'd IW' (in column AH), and the fO2 relative to the Nickle-Nickle-Oxide buffer as defined by Huebner and Sato (1970), listed as 'd NNO' (in column AI),
+11. The output file will contain all the initial data you used and the results for each row in columns AE - AI. In column AE you will find the temperature (in Celsius) calculated by the olivine-spinel geothermometer. If you input your own temperature, the output will simply be the temperature in Celsius you listed. In columns AF – AI, you will find the oxybarometer results. These include the absolute log fO2 (in column AF), the fO2 relative to the Quartz-Fayalite-Magnetite buffer as defined by Frost (1991), listed as 'd QFM' (in column AG), the fO2 relative to the Iron-Wustite buffer as defined by Euster and Wones (1982), listed as 'd IW' (in column AH), and the fO2 relative to the Nickle-Nickle-Oxide buffer as defined by Huebner and Sato (1970), listed as 'd NNO' (in column AI).
+12. The Fe-Mg equilibrium value of olivine and pyroxene is shown in column AL. For olivine and pyroxene to be in chemical equilibrium the value should be ~1.2 (Longhi and Pan). See reference for more information.
 
 If you use the results derived from this app in publications, please cite it using the DOI badge indicated.
 
@@ -33,6 +34,9 @@ Herd, C.D.K., 2008. Basalts as Probes of Planetary Interior Redox State. Reviews
 Huebner JS, Sato M (1970) Oxygen fugacity-temperature relationships of manganese oxide and nickel oxide buffers. Am Mineral 55:934-952
 
 Jianping, L., Kornprobst, J., Vielzeuf, D., Fabriès, J., 1995. An improved experimental calibration of the olivine-spinel geothermometer. Chin. J. of Geochem. 14, 68–77. https://doi.org/10.1007/BF02840385
+
+Longhi, J., Pan, V., 1989. The Parent Magmas of the SNC Meteorites. NASA Special
+Publication 498, 84
 
 Myers, J., Eugster, H.P., 1983. The system Fe-Si-O: Oxygen buffer calibrations to 1,500K. Contr. Mineral. and Petrol. 82, 75–90. https://doi.org/10.1007/BF00371177
 
