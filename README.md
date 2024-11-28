@@ -26,7 +26,6 @@ If you use the results derived from this app in publications, please cite it usi
     
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gl/SophieBenaroya%2Folivine-opx-spinel-geothermo-oxybarometer/HEAD)
 
-
 References: 
 
 Coogan L. A., Saunders A. D., and Wilson R. N. 2014. Aluminum-in-olivine thermometry of primitive basalts: Evidence of an anomalously hot mantle source for large igneous provinces. Chemical Geology 368:1–10.
