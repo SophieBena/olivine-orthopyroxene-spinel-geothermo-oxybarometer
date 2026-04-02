@@ -1,8 +1,13 @@
 # Olivine-Orthopyroxene-Spinel geothermo-oxybarometer
 
-New Update!: Now choose between using the Fe-Mg olivine-spinel geothermometer from Jianping et al. (1995) or the Al-in-olivine geothermometer from Wan et al. (2008) and Coogan et al. (2014). Note: To use the Al-in-olivine geothermometer, an Al2O3 wt.% >0.00 is needed for all olivine and spinel data - if these cells have a value of 0.00 the code will stop running once it reaches the cell!
+Welcome! This project is an updated online fO2 and temperature calculator built using the following:
+(1) The olivine-spinel geothermometer from Jianping et al. (1995)
+(2) The the Al-in-olivine geothermometer from Coogan et al. (2014) and Wan et al. (2008)
+(3) The olivine-orthopyroxene-spinel geo-oxybarometer from Sack and Ghiorso, (1991a, b, 1994a, b, c). 
 
-Welcome! This project uses either the olivine-spinel geothermometer from Jianping et al. (1995), the Al-in-olivine geothermometer from Coogan et al. (2014) and Wan et al. (2008) and the olivine-orthopyroxene-spinel geo-oxybarometer from Sack and Ghiorso, (1991a, b, 1994a, b, c). The calculators in the Jupyter notebook are built upon the ThermoEngine package from the ENKI project.
+The calculators in the Jupyter notebook are built upon the ThermoEngine package from the ENKI project.
+
+Note: To use the Al-in-olivine geothermometer, an Al2O3 wt.% >0.00 is needed for all olivine and spinel data - if these cells have a value of 0.00 the code will stop running once it reaches the cell!
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7682607.svg)](https://doi.org/10.5281/zenodo.7682607)
 
